@@ -1,0 +1,679 @@
+{
+  "agent": "briefagent",
+  "task_accuracy": 1.0,
+  "n_cases": 8,
+  "results": [
+    {
+      "case_id": "email_001",
+      "field": "business_function",
+      "expected": "Commercial",
+      "predicted": "Commercial",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_001",
+      "field": "brand",
+      "expected": "Paincure",
+      "predicted": "Paincure",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_001",
+      "field": "country",
+      "expected": "Germany",
+      "predicted": "Germany",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_001",
+      "field": "therapy_area",
+      "expected": "Immunology",
+      "predicted": "Immunology",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_001",
+      "field": "project_name",
+      "expected": "Paincure Winter Efficacy RTE",
+      "predicted": "Paincure Winter Efficacy RTE",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_001",
+      "field": "release_date",
+      "expected": "2027-03-15",
+      "predicted": "2027-03-15",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_001",
+      "field": "mlr_number",
+      "expected": "48213",
+      "predicted": "48213",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_001",
+      "field": "target_audience",
+      "expected": "HCPs",
+      "predicted": "HCPs",
+      "confidence": 0.6,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_001",
+      "field": "key_message",
+      "expected": "Paincure offers sustained relief from week 2",
+      "predicted": "Paincure offers sustained relief from week 2",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_001",
+      "field": "subject_line",
+      "expected": "Relief that lasts from week two",
+      "predicted": "Relief that lasts from week two",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_001",
+      "field": "send_date",
+      "expected": "2027-03-16",
+      "predicted": "2027-03-16",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_001",
+      "field": "business_function",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "case_id": "edetail_001",
+      "field": "brand",
+      "expected": "Stubixyn",
+      "predicted": "Stubixyn",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_001",
+      "field": "country",
+      "expected": "Italy",
+      "predicted": "Italy",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_001",
+      "field": "therapy_area",
+      "expected": "PAH",
+      "predicted": "PAH",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_001",
+      "field": "project_name",
+      "expected": "Stubixyn Launch eDetail",
+      "predicted": "Stubixyn Launch eDetail",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_001",
+      "field": "release_date",
+      "expected": "2027-04-01",
+      "predicted": "2027-04-01",
+      "confidence": 0.8,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_001",
+      "field": "mlr_number",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "case_id": "edetail_001",
+      "field": "target_audience",
+      "expected": "Pulmonologists and cardiologists",
+      "predicted": "Pulmonologists and cardiologists",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_001",
+      "field": "key_message",
+      "expected": "Stubixyn improves exercise capacity in PAH",
+      "predicted": "Stubixyn improves exercise capacity in PAH",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_001",
+      "field": "slide_count",
+      "expected": "12",
+      "predicted": "12",
+      "confidence": 0.8,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_001",
+      "field": "business_function",
+      "expected": "Commercial",
+      "predicted": "Commercial",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_001",
+      "field": "brand",
+      "expected": "Cancure",
+      "predicted": "Cancure",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_001",
+      "field": "country",
+      "expected": "Spain",
+      "predicted": "Spain",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_001",
+      "field": "therapy_area",
+      "expected": "Cardiology",
+      "predicted": "Cardiology",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_001",
+      "field": "project_name",
+      "expected": "Cancure HCP Portal Refresh",
+      "predicted": "Cancure HCP Portal Refresh",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_001",
+      "field": "release_date",
+      "expected": "2027-04-30",
+      "predicted": "2027-04-30",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_001",
+      "field": "mlr_number",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "case_id": "website_001",
+      "field": "target_audience",
+      "expected": "HCPs",
+      "predicted": "HCPs",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_001",
+      "field": "key_message",
+      "expected": "Cancure protects the heart for longer",
+      "predicted": "Cancure protects the heart for longer",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_001",
+      "field": "page_count",
+      "expected": "8",
+      "predicted": "8",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_002",
+      "field": "business_function",
+      "expected": "Commercial",
+      "predicted": "Commercial",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_002",
+      "field": "brand",
+      "expected": "Paincure",
+      "predicted": "Paincure",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_002",
+      "field": "country",
+      "expected": "Germany",
+      "predicted": "Spain",
+      "confidence": 0.55,
+      "outcome": "wrong"
+    },
+    {
+      "case_id": "email_002",
+      "field": "therapy_area",
+      "expected": "Immunology",
+      "predicted": "Immunology",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_002",
+      "field": "project_name",
+      "expected": "Paincure Patient Newsletter Q2",
+      "predicted": "Paincure Patient Newsletter Q2",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_002",
+      "field": "release_date",
+      "expected": "2027-05-04",
+      "predicted": "2027-05-04",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_002",
+      "field": "mlr_number",
+      "expected": "50117",
+      "predicted": "50117",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_002",
+      "field": "target_audience",
+      "expected": "patients",
+      "predicted": "patients",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_002",
+      "field": "key_message",
+      "expected": "Simple tips to stay active",
+      "predicted": "Simple tips to stay active",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_002",
+      "field": "subject_line",
+      "expected": "Living well with Paincure",
+      "predicted": "Living well with Paincure",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_002",
+      "field": "send_date",
+      "expected": "2027-05-04",
+      "predicted": "2027-05-04",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_003",
+      "field": "business_function",
+      "expected": "Medical",
+      "predicted": "Medical",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_003",
+      "field": "brand",
+      "expected": "Cancure",
+      "predicted": "Cancure",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_003",
+      "field": "country",
+      "expected": "UK",
+      "predicted": "UK",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_003",
+      "field": "therapy_area",
+      "expected": "Cardiology",
+      "predicted": "Cardiology",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_003",
+      "field": "project_name",
+      "expected": "Cancure Safety Update Email",
+      "predicted": "Cancure Safety Update Email",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_003",
+      "field": "release_date",
+      "expected": "2027-03-03",
+      "predicted": null,
+      "confidence": null,
+      "outcome": "missed"
+    },
+    {
+      "case_id": "email_003",
+      "field": "mlr_number",
+      "expected": "61002",
+      "predicted": "61002",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_003",
+      "field": "target_audience",
+      "expected": "Cardiologists",
+      "predicted": "Cardiologists",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_003",
+      "field": "key_message",
+      "expected": "Updated safety information for Cancure",
+      "predicted": "Updated safety information for Cancure",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_003",
+      "field": "subject_line",
+      "expected": "Important safety update for Cancure",
+      "predicted": "Important safety update for Cancure",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_003",
+      "field": "send_date",
+      "expected": "2027-03-03",
+      "predicted": null,
+      "confidence": null,
+      "outcome": "missed"
+    },
+    {
+      "case_id": "edetail_002",
+      "field": "business_function",
+      "expected": "Commercial",
+      "predicted": "Commercial",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_002",
+      "field": "brand",
+      "expected": "Paincure",
+      "predicted": "Paincure",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_002",
+      "field": "country",
+      "expected": "Italy",
+      "predicted": "Italy",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_002",
+      "field": "therapy_area",
+      "expected": "Immunology",
+      "predicted": "Immunology",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_002",
+      "field": "project_name",
+      "expected": "Paincure Rheum eDetail",
+      "predicted": "Paincure Rheum eDetail",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_002",
+      "field": "release_date",
+      "expected": "2027-06-10",
+      "predicted": "2027-06-10",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_002",
+      "field": "mlr_number",
+      "expected": "70021",
+      "predicted": "70021",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_002",
+      "field": "target_audience",
+      "expected": "Rheumatologists",
+      "predicted": "Rheumatologists",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_002",
+      "field": "key_message",
+      "expected": "Paincure helps patients move freely",
+      "predicted": "Paincure helps patients move freely",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "edetail_002",
+      "field": "slide_count",
+      "expected": "14",
+      "predicted": "10",
+      "confidence": 0.8,
+      "outcome": "wrong"
+    },
+    {
+      "case_id": "website_002",
+      "field": "business_function",
+      "expected": "Commercial",
+      "predicted": "Commercial",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_002",
+      "field": "brand",
+      "expected": "Stubixyn",
+      "predicted": "Stubixyn",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_002",
+      "field": "country",
+      "expected": "Spain",
+      "predicted": "Spain",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_002",
+      "field": "therapy_area",
+      "expected": "PAH",
+      "predicted": "PAH",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_002",
+      "field": "project_name",
+      "expected": "Stubixyn Spain Landing Page",
+      "predicted": "Stubixyn Spain Landing Page",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_002",
+      "field": "release_date",
+      "expected": "2027-07-01",
+      "predicted": "2027-07-01",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_002",
+      "field": "mlr_number",
+      "expected": "80455",
+      "predicted": "80455",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_002",
+      "field": "target_audience",
+      "expected": "HCPs",
+      "predicted": "HCPs",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_002",
+      "field": "key_message",
+      "expected": "Stubixyn: proven in PAH",
+      "predicted": "Stubixyn: proven in PAH",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "website_002",
+      "field": "page_count",
+      "expected": "1",
+      "predicted": "1",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_004",
+      "field": "business_function",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "case_id": "email_004",
+      "field": "brand",
+      "expected": "Paincure",
+      "predicted": "Paincure",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_004",
+      "field": "country",
+      "expected": "Germany",
+      "predicted": "Germany",
+      "confidence": 0.85,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_004",
+      "field": "therapy_area",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "case_id": "email_004",
+      "field": "project_name",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "case_id": "email_004",
+      "field": "release_date",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "case_id": "email_004",
+      "field": "mlr_number",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "case_id": "email_004",
+      "field": "target_audience",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "case_id": "email_004",
+      "field": "key_message",
+      "expected": "Paincure now approved for a new indication",
+      "predicted": "Paincure now approved for a new indication",
+      "confidence": 0.95,
+      "outcome": "correct"
+    },
+    {
+      "case_id": "email_004",
+      "field": "subject_line",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    },
+    {
+      "case_id": "email_004",
+      "field": "send_date",
+      "expected": null,
+      "predicted": null,
+      "confidence": null,
+      "outcome": "correct_absent"
+    }
+  ]
+}
