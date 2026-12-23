@@ -1,0 +1,79 @@
+name: release-qa
+on:
+  workflow_dispatch:
+    inputs:
+      product:
+        description: Product enrolled in QA
+        required: true
+        type: choice
+        options: [trainmap, funlearn]
+      release:
+        description: Verified immutable deployment ID or version plus commit
+        required: true
+        type: string
+      mode:
+        description: Smoke = public TrainMap read-only. Release = authorized QA staging with test data.
+        required: true
+        type: choice
+        options: [smoke, release]
+      ai_mode:
+        description: FunLearn architecture (curated requires independent review)
+        required: true
+        type: choice
+        options: [generative, curated]
+permissions:
+  contents: read
+concurrency:
+  group: release-qa-${{ inputs.product }}
+  cancel-in-progress: false
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      QA_PRODUCT: ${{ inputs.product }}
+      QA_RELEASE: ${{ inputs.release }}
+      QA_MODE: ${{ inputs.mode }}
+      QA_AI_MODE: ${{ inputs.ai_mode }}
+      TRAINMAP_QA_URL: ${{ secrets.TRAINMAP_QA_URL }}
+      FUNLEARN_QA_URL: ${{ secrets.FUNLEARN_QA_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e ".[web]" pytest
+      - run: pytest -q
+      - run: python -m playwright install --with-deps chromium firefox webkit
+      - name: Run version-bound gate
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$QA_MODE" == smoke && "$QA_PRODUCT" == trainmap ]]; then
+            TARGET="https://trainmapindia.com"
+          elif [[ "$QA_PRODUCT" == trainmap ]]; then
+            TARGET="${TRAINMAP_QA_URL:?Authorized staging origin required}"
+          else
+            TARGET="${FUNLEARN_QA_URL:?Authorized test origin required}"
+          fi
+          REVIEW=()
+          if [[ -f "qa/reviews/${QA_PRODUCT}.json" ]]; then
+            REVIEW=(--review "qa/reviews/${QA_PRODUCT}.json")
+          fi
+          agenteval-release --product "$QA_PRODUCT" --release "$QA_RELEASE" --url "$TARGET" --mode "$QA_MODE" --ai-mode "$QA_AI_MODE" "${REVIEW[@]}" --out reports/release
+      - name: Summarize gate
+        if: always()
+        run: |
+          if [[ -f reports/release/release.json ]]; then
+            python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+          g=json.loads(Path("reports/release/release.json").read_text())["gate"]
+          print("# Independent release evaluation")
+          print("Decision:", g["decision"])
+          print("Counts:", g["counts"])
+          print("Detailed evidence stays in the authorized review environment.")
+          PY
+          else
+            echo "NO_GO: evaluator could not produce evidence." >> "$GITHUB_STEP_SUMMARY"
+          fi

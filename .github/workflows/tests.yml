@@ -10,3 +10,16 @@ jobs:
           python-version: "3.11"
       - run: pip install -e . pytest
       - run: pytest -q
+  browser-fixture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      AGENTEVAL_BROWSER_FIXTURE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e ".[web]" pytest
+      - run: python -m playwright install --with-deps chromium firefox webkit
+      - run: pytest -q tests/test_browser_fixture.py

@@ -23,3 +23,12 @@ def test_judge_only_for_free_text_and_cached():
     assert not match("brand", "Paincure", "Cancure")  # structured: no LLM call
     assert match("brand", "Paincure", "paincure")
     assert fake.calls == 1
+
+
+def test_invalid_verdict_does_not_match():
+    class MalformedClient(FakeClient):
+        def create(self, **kwargs):
+            assert "untrusted data" in kwargs["system"]
+            return SimpleNamespace(content=[SimpleNamespace(type="text", text="MATCH but actually wrong")])
+    match = claude_judge({"key_message"}, client=MalformedClient(), model="test")
+    assert not match("key_message", "North", "South")
