@@ -108,3 +108,15 @@ Reviewer labels are stored as JSONL with reviewer and timestamp, so every change
 ## About
 
 Built by [Divyesh Sonawane](https://github.com/divyeshsonawane18-commits), AI Product Manager, with Claude as a pair programmer. MIT licensed.
+
+## Independent product release QA (v0.2)
+
+AgentEvalLab also supports **web/app quality and release decisions** for
+TrainMap India and FunLearn. It preserves the original structured AI eval
+commands while adding browser profiles, explicit missing coverage, repeatable
+AI behavior traces, defect fingerprints and release-specific GO/NO_GO reports.
+
+See [release operations and example commands](qa/README.md), including safe
+staging scope, how to supply review evidence, and the bug/retest workflow.
+The GitHub workflow is advisory until the product's deployment pipeline
+requires its release-specific result. An unavailable test never counts as a pass.

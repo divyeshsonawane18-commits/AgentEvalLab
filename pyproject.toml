@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agentevallab"
-version = "0.1.0"
+version = "0.2.0"
 description = "Evaluate AI agents: golden sets, field level metrics, confidence calibration, LLM as judge and human review"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -14,10 +14,14 @@ dependencies = []
 
 [project.optional-dependencies]
 llm = ["anthropic>=0.40"]
+web = ["playwright>=1.48,<2"]
 briefagent = ["briefagent @ git+https://github.com/divyeshsonawane18-commits/BriefAgent.git"]
 
 [project.scripts]
 agenteval = "agentevallab.cli:main"
+agenteval-release = "agentevallab.release:main"
+agenteval-behavior = "agentevallab.behavior:main"
+agenteval-triage = "agentevallab.triage:main"
 
 [tool.setuptools]
 packages = ["agentevallab"]
