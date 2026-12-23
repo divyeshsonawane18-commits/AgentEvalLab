@@ -72,6 +72,9 @@ def build_plan(product: str, ai_mode: str = "generative") -> list[Spec]:
         ("ux", "Human exploratory task completion and visual review, including error/empty states", "high", "ux"),
         ("performance", "Staging latency, Core Web Vitals, slow network and recovery; agreed budget", "high", "performance"),
         ("regression", "Reproduce each previously reported fix and compare baseline on the same cohort", "high", "regression"),
+        ("product-outcome", "Approved problem, persona/JTBD, evidence, hypothesis, acceptance criteria and product outcome", "high", "product"),
+        ("product-measurement", "Privacy-safe measurement plan, baseline/denominator, event verification, success and guardrail metrics", "high", "product"),
+        ("product-rollout", "Release/rollback readiness, support ownership, risks and post-launch learning plan", "high", "product"),
     ]
     specific = {
         "trainmap": [

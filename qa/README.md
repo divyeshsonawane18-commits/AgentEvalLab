@@ -135,3 +135,11 @@ and fails when evidence is incomplete. It does not publish, mutate the product
 or create public issues automatically. The connected background agent manages
 GitHub issue lifecycle and version discovery; a future product pipeline can
 invoke this as a required gate.
+
+## Product quality and continuous improvement
+
+Use [the product management playbook](product-management.md) from discovery
+through launch and post-release learning. Product outcome, analytics readiness
+and rollout checks are part of the release plan. Proposed North Stars and
+guardrails must be validated with actual users and instrumented data, not
+treated as measured results.

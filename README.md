@@ -120,3 +120,8 @@ See [release operations and example commands](qa/README.md), including safe
 staging scope, how to supply review evidence, and the bug/retest workflow.
 The GitHub workflow is advisory until the product's deployment pipeline
 requires its release-specific result. An unavailable test never counts as a pass.
+
+The [product management playbook](qa/product-management.md) also brings
+continuous discovery, outcome measurement, evidence-based prioritization,
+experiment design, delivery metrics and post-launch learning into independent
+release evaluation.
